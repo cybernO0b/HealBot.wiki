@@ -17,6 +17,8 @@
 2) Выберите в поле "Команды HealBot" параметр "Переключение сдерживания звука когда используется авто аксессуар"
 3) Нажмите "Пуск"
 
+<img src="https://github.com/cybernO0b/Images-for-HealBot/blob/main/Проблема1.jpg" width='333px'>
+
 
 
 
